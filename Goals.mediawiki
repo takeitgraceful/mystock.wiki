@@ -1,7 +1,0 @@
-1. Local Sign Up
-2. Link to Facebook Account 
-3. User Data Manipulation with Graphs 
-4. Integrate with Video 
-5. Stock Ticker
-6. Overview Page
-7. User Metrics
