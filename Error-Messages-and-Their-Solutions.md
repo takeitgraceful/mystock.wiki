@@ -70,3 +70,5 @@ const store = createStore(
 );
 
 I may need to adjust this in order to troubleshoot later.
+
+https://github.com/reduxjs/redux/issues/2359#issuecomment-376050171
