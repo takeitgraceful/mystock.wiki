@@ -19,3 +19,54 @@ at
 https://cloud.mongodb.com/v2/5e89566beeb0210933a83273#security/network/accessList
 
 I added all IP addresses. 
+
+Error 2
+
+×
+TypeError: Cannot read property 'apply' of undefined
+(anonymous function)
+node_modules/redux/es/redux.js:600
+  597 | 
+  598 |   return funcs.reduce(function (a, b) {
+  599 |     return function () {
+> 600 |       return a(b.apply(void 0, arguments));
+  601 |     };
+  602 |   });
+  603 | }
+View compiled
+createStore
+node_modules/redux/es/redux.js:79
+  76 |     throw new Error('Expected the enhancer to be a function.');
+  77 |   }
+  78 | 
+> 79 |   return enhancer(createStore)(reducer, preloadedState);
+     | ^  80 | }
+  81 | 
+  82 | if (typeof reducer !== 'function') {
+View compiled
+Module../src/store.js
+src/store.js:7
+   4 | 
+   5 | const initialState = {};
+   6 | const middleware = [thunk];
+>  7 | const store = createStore(
+   8 |   rootReducer,
+   9 |   initialState,
+  10 |   compose(
+
+Solution 
+
+Dev-tools needs to be commented out in 
+
+/Users/jacobmcmaster-bigum/mystock/client/src/store.js
+
+const store = createStore(
+  rootReducer,
+  initialState,
+  compose(
+    applyMiddleware(...middleware),
+  //  window.__REDUX_DEVTOOLS_EXTENSION__ && window.__REDUX_DEVTOOLS_EXTENSION__()
+  )
+);
+
+I may need to adjust this in order to troubleshoot later.
