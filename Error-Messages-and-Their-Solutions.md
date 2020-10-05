@@ -72,3 +72,9 @@ const store = createStore(
 I may need to adjust this in order to troubleshoot later.
 
 https://github.com/reduxjs/redux/issues/2359#issuecomment-376050171
+
+Error: 
+npm ERR! code ELIFECYCLE
+
+Solution:
+https://stackoverflow.com/questions/42308879/how-to-solve-npm-error-npm-err-code-elifecycle
